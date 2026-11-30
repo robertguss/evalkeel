@@ -1,3 +1,8 @@
+> **Archived — Consolidated into `robertguss/keel-stack`**
+>
+> `evalkeel` now lives in the unified [`keel-stack`](https://github.com/robertguss/keel-stack/tree/main/crates/evalkeel) monorepo as **`keel eval`**.
+> Install the single `keel` binary from [keel.robertguss.com](https://keel.robertguss.com/) — and run `keel shims install` if you want to keep invoking `evalkeel` directly via multi-call symlink.
+
 # `evalkeel`
 
 **Part of the [Keel Data Stack](https://github.com/robertguss/keel-stack) (Tool #16).**
